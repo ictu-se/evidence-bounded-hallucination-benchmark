@@ -1,0 +1,116 @@
+{
+  "judge_model": "qwen2.5:3b",
+  "n": 240,
+  "parse_ok": 240,
+  "agreement": [
+    {
+      "metric": "unsupported_any",
+      "n": 240,
+      "tp": 20,
+      "tn": 111,
+      "fp": 100,
+      "fn": 9,
+      "accuracy": 0.5458,
+      "precision_auto_vs_judge": 0.1667,
+      "recall_auto_vs_judge": 0.6897,
+      "f1_auto_vs_judge": 0.2685,
+      "cohen_kappa": 0.0917,
+      "auto_positive_rate": 0.5,
+      "judge_positive_rate": 0.1208
+    },
+    {
+      "metric": "unsupported_actor",
+      "n": 240,
+      "tp": 1,
+      "tn": 198,
+      "fp": 36,
+      "fn": 5,
+      "accuracy": 0.8292,
+      "precision_auto_vs_judge": 0.027,
+      "recall_auto_vs_judge": 0.1667,
+      "f1_auto_vs_judge": 0.0465,
+      "cohen_kappa": 0.0036,
+      "auto_positive_rate": 0.1542,
+      "judge_positive_rate": 0.025
+    },
+    {
+      "metric": "unsupported_name",
+      "n": 240,
+      "tp": 8,
+      "tn": 206,
+      "fp": 13,
+      "fn": 13,
+      "accuracy": 0.8917,
+      "precision_auto_vs_judge": 0.381,
+      "recall_auto_vs_judge": 0.381,
+      "f1_auto_vs_judge": 0.381,
+      "cohen_kappa": 0.3216,
+      "auto_positive_rate": 0.0875,
+      "judge_positive_rate": 0.0875
+    },
+    {
+      "metric": "unsupported_description",
+      "n": 240,
+      "tp": 14,
+      "tn": 160,
+      "fp": 26,
+      "fn": 40,
+      "accuracy": 0.725,
+      "precision_auto_vs_judge": 0.35,
+      "recall_auto_vs_judge": 0.2593,
+      "f1_auto_vs_judge": 0.2979,
+      "cohen_kappa": 0.1316,
+      "auto_positive_rate": 0.1667,
+      "judge_positive_rate": 0.225
+    },
+    {
+      "metric": "unsupported_workflow_steps",
+      "n": 240,
+      "tp": 45,
+      "tn": 64,
+      "fp": 17,
+      "fn": 114,
+      "accuracy": 0.4542,
+      "precision_auto_vs_judge": 0.7258,
+      "recall_auto_vs_judge": 0.283,
+      "f1_auto_vs_judge": 0.4072,
+      "cohen_kappa": 0.0565,
+      "auto_positive_rate": 0.2583,
+      "judge_positive_rate": 0.6625
+    }
+  ],
+  "by_condition": [
+    {
+      "condition": "baseline",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.1,
+      "judge_major_rate": 0.8833,
+      "judge_minor_rate": 0.0
+    },
+    {
+      "condition": "evidence_bounded",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.0833,
+      "judge_major_rate": 0.7167,
+      "judge_minor_rate": 0.0
+    },
+    {
+      "condition": "no_api_evidence",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.1833,
+      "judge_major_rate": 0.75,
+      "judge_minor_rate": 0.0
+    },
+    {
+      "condition": "scope_rules",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.1167,
+      "judge_major_rate": 0.7167,
+      "judge_minor_rate": 0.0
+    }
+  ]
+}

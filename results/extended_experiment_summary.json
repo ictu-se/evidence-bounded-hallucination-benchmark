@@ -1,0 +1,23 @@
+{
+  "rows": 2392,
+  "families": [
+    "distractor",
+    "evidence_ablation",
+    "output_constraint"
+  ],
+  "conditions": [
+    "ablation_paths_only",
+    "ablation_summary_only",
+    "api_only",
+    "code_api_no_test",
+    "code_api_test",
+    "code_test_no_api",
+    "constraint_cited_fields",
+    "constraint_step_citations",
+    "constraint_uncertainty",
+    "distractor_api",
+    "distractor_mixed",
+    "distractor_semantic",
+    "full_evidence"
+  ]
+}

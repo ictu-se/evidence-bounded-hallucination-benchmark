@@ -1,0 +1,5 @@
+condition,n,auto_unsupported_any,judge_unsupported_any,judge_major_rate,judge_minor_rate
+baseline,60,0.5,0.1,0.8833,0.0
+evidence_bounded,60,0.5,0.0833,0.7167,0.0
+no_api_evidence,60,0.5,0.1833,0.75,0.0
+scope_rules,60,0.5,0.1167,0.7167,0.0

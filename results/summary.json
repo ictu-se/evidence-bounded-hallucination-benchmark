@@ -1,0 +1,20 @@
+{
+  "tasks": 184,
+  "prediction_rows": 1840,
+  "path_probe_rows": 184,
+  "models": [
+    "llama3.2:3b",
+    "qwen2.5-coder:1.5b",
+    "qwen2.5-coder:14b",
+    "qwen2.5-coder:3b",
+    "qwen2.5-coder:7b",
+    "qwen2.5:3b",
+    "qwen2.5:7b"
+  ],
+  "conditions": [
+    "baseline",
+    "evidence_bounded",
+    "no_api_evidence",
+    "scope_rules"
+  ]
+}

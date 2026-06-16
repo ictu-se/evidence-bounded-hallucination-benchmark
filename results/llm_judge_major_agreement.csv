@@ -1,0 +1,6 @@
+metric,n,tp,tn,fp,fn,accuracy,precision_auto_vs_judge,recall_auto_vs_judge,f1_auto_vs_judge,cohen_kappa,auto_positive_rate,judge_positive_rate
+unsupported_any,240,20,111,100,9,0.5458,0.1667,0.6897,0.2685,0.0917,0.5,0.1208
+unsupported_actor,240,1,198,36,5,0.8292,0.027,0.1667,0.0465,0.0036,0.1542,0.025
+unsupported_name,240,8,206,13,13,0.8917,0.381,0.381,0.381,0.3216,0.0875,0.0875
+unsupported_description,240,14,160,26,40,0.725,0.35,0.2593,0.2979,0.1316,0.1667,0.225
+unsupported_workflow_steps,240,45,64,17,114,0.4542,0.7258,0.283,0.4072,0.0565,0.2583,0.6625

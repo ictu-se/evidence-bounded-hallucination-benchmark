@@ -1,0 +1,11 @@
+{
+  "paired_statistics": "results/robustness_paired_statistics.csv",
+  "risk_adjusted_model_ranking": "results/risk_adjusted_model_ranking.csv",
+  "top_risk_adjusted_model": {
+    "model": "qwen2.5-coder:14b",
+    "n": 184,
+    "unsupported_any": 0.2663,
+    "name_token_f1": 0.655,
+    "risk_adjusted_score": 0.4806
+  }
+}

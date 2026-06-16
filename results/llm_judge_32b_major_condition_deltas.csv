@@ -1,0 +1,4 @@
+contrast,left,right,delta_left_minus_right
+baseline_minus_evidence_bounded,baseline,evidence_bounded,0.1333
+no_api_minus_evidence_bounded,no_api_evidence,evidence_bounded,0.1
+scope_rules_minus_evidence_bounded,scope_rules,evidence_bounded,0.05

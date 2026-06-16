@@ -1,0 +1,116 @@
+{
+  "judge_model": "qwen2.5-coder:32b",
+  "n": 240,
+  "parse_ok": 240,
+  "agreement": [
+    {
+      "metric": "unsupported_any",
+      "n": 240,
+      "tp": 110,
+      "tn": 21,
+      "fp": 10,
+      "fn": 99,
+      "accuracy": 0.5458,
+      "precision_auto_vs_judge": 0.9167,
+      "recall_auto_vs_judge": 0.5263,
+      "f1_auto_vs_judge": 0.6687,
+      "cohen_kappa": 0.0917,
+      "auto_positive_rate": 0.5,
+      "judge_positive_rate": 0.8708
+    },
+    {
+      "metric": "unsupported_actor",
+      "n": 240,
+      "tp": 0,
+      "tn": 203,
+      "fp": 37,
+      "fn": 0,
+      "accuracy": 0.8458,
+      "precision_auto_vs_judge": 0.0,
+      "recall_auto_vs_judge": 0.0,
+      "f1_auto_vs_judge": 0.0,
+      "cohen_kappa": 0.0,
+      "auto_positive_rate": 0.1542,
+      "judge_positive_rate": 0.0
+    },
+    {
+      "metric": "unsupported_name",
+      "n": 240,
+      "tp": 21,
+      "tn": 125,
+      "fp": 0,
+      "fn": 94,
+      "accuracy": 0.6083,
+      "precision_auto_vs_judge": 1.0,
+      "recall_auto_vs_judge": 0.1826,
+      "f1_auto_vs_judge": 0.3088,
+      "cohen_kappa": 0.1888,
+      "auto_positive_rate": 0.0875,
+      "judge_positive_rate": 0.4792
+    },
+    {
+      "metric": "unsupported_description",
+      "n": 240,
+      "tp": 22,
+      "tn": 147,
+      "fp": 18,
+      "fn": 53,
+      "accuracy": 0.7042,
+      "precision_auto_vs_judge": 0.55,
+      "recall_auto_vs_judge": 0.2933,
+      "f1_auto_vs_judge": 0.3826,
+      "cohen_kappa": 0.2111,
+      "auto_positive_rate": 0.1667,
+      "judge_positive_rate": 0.3125
+    },
+    {
+      "metric": "unsupported_workflow_steps",
+      "n": 240,
+      "tp": 50,
+      "tn": 58,
+      "fp": 12,
+      "fn": 120,
+      "accuracy": 0.45,
+      "precision_auto_vs_judge": 0.8065,
+      "recall_auto_vs_judge": 0.2941,
+      "f1_auto_vs_judge": 0.431,
+      "cohen_kappa": 0.0844,
+      "auto_positive_rate": 0.2583,
+      "judge_positive_rate": 0.7083
+    }
+  ],
+  "by_condition": [
+    {
+      "condition": "baseline",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.9333,
+      "judge_major_rate": 0.9333,
+      "judge_minor_rate": 0.0
+    },
+    {
+      "condition": "evidence_bounded",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.8,
+      "judge_major_rate": 0.7333,
+      "judge_minor_rate": 0.0667
+    },
+    {
+      "condition": "no_api_evidence",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.9,
+      "judge_major_rate": 0.8833,
+      "judge_minor_rate": 0.0167
+    },
+    {
+      "condition": "scope_rules",
+      "n": 60,
+      "auto_unsupported_any": 0.5,
+      "judge_unsupported_any": 0.85,
+      "judge_major_rate": 0.85,
+      "judge_minor_rate": 0.0
+    }
+  ]
+}
